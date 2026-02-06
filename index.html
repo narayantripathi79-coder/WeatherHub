@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WeatherHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+    <meta name="description" content="Simple Weather App using OpenWeatherMap API">
+</head>
+<body>
+    <div class="container">
+        <div class="weather-card">
+            <h1 style="color: green;">WeatherHub</h1>
+            <h3>Weather Hub</h3>
+
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button id="city-input-btn">Get Weather</button>
+
+            <p id="error-message" class="error-message"></p>
+
+            <div id="weather-info" class="animate__animated animate__fadeIn">
+                <div class="main-weather">
+                    <div class="left-section">
+                        <h2 id="city-name"></h2>
+                        <p id="date-time"></p>
+                        <p id="wind-info"></p>
+                    </div>
+                    <div class="right-section">
+                        <img id="weather-icon" src="" alt="Weather Icon" class="large-icon">
+                        <p id="temperature" class="big-temp"></p>
+                        <p id="description"></p>
+                        <p id="humidity"></p>
+                        <p id="max-min"></p>
+                    </div>
+                </div>
+
+                <div class="hourly-forecast">
+                    <h4>Hourly Forecast</h4>
+                    <div id="hourly-container" class="hourly-items"></div>
+                </div>
+
+                <div class="weekly-forecast">
+                    <h4>7-Day Forecast</h4>
+                    <div id="weekly-container" class="weekly-items"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 WeatherHub.in<br>Made by Narayan &middot; HelloPlatforms</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://momentjs.com/downloads/moment.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
